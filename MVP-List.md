@@ -38,7 +38,7 @@
  _`Due:6/12/2020`_  
 
 ## **`Bonus Features`** 
-**Favorites**
+**Favorites**  
 **Messaging**
 
 
