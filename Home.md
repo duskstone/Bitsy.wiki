@@ -3,3 +3,4 @@ Welcome to the Bitsy wiki!
 ## **Bitsy Design Documents**
 
 **_An Etsy clone, a one stop shop for hand-made game inspired products_**
+
