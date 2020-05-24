@@ -6,6 +6,6 @@ Welcome to the Bitsy wiki!
 
 [Schema](https://github.com/duskstone/Bitsy/wiki/Schema)  
 [MVP List](https://github.com/duskstone/Bitsy/wiki/MVP-List)  
-[Sample State](https://github.com/duskstone/Bitsy/wiki/Sample-State)
-[Backend Routes](https://github.com/duskstone/Bitsy/wiki/Backend-Routes)
+[Sample State](https://github.com/duskstone/Bitsy/wiki/Sample-State)  
+[Backend Routes](https://github.com/duskstone/Bitsy/wiki/Backend-Routes)  
 [Frontend Routes](https://github.com/duskstone/Bitsy/wiki/Frontend-Routes)
