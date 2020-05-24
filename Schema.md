@@ -23,6 +23,7 @@
 | `name` | string | not null, foreign key |
 | `description` | string | not null | 
 | `category` | string | not null |
+| `price` | float | not null |
 | `seller_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
