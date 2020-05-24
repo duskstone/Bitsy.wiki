@@ -29,7 +29,7 @@
 * index on `seller_id`
 
 
-## `cart items`
+## `carts`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
@@ -40,6 +40,18 @@
 | `updated_at` | datetime | not null |
 * index on `user_id`
 * index on `product_id`
+
+## `cart_items`
+| column name | data type | details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `cart_id` | string | not null, indexed, foreign key |
+| `product_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* index on `cart_id`
+* index on `product_id`
+
 
 ## `reviews`
 | column name | data type | details |
