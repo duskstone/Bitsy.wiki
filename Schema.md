@@ -63,14 +63,14 @@
 | `updated_at` | datetime | not null |
 * index on `user_id`
 
-## 'favorites` 
+## `favorites` 
 | column name | data type | details |
 | --- | --- | --- |
 | `id | integer | not null, primary key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-## 'categories` 
+## `categories` 
 | column name | data type | details |
 | --- | --- | --- |
 | `id | integer | not null, primary key |
