@@ -40,6 +40,7 @@
 ## **`Bonus Features`** 
 **Favorites**  
 **Messaging**
+**Categories**
 
 
 
