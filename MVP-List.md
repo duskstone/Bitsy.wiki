@@ -30,7 +30,7 @@
 * Reviews can be accessed on the product page  
  _`Due:6/7/2020`_  
 
-## 6. Search Bar 
+## 6. Search
 * Users can search any product or category  
  _`Due:6/11/2020`_  
 
