@@ -19,16 +19,16 @@
 * Each product will have its own product page with detailed information (price, description, reviews)  
  _`Due:6/5/2020`_
 
-## 4. Reviews  
-* Logged in users can review products they have purchased 
-* Reviews can be accessed on the product page  
- _`Due:6/7/2020`_  
-
-## 5. Shopping Cart 
+## 4. Shopping Cart 
 * Logged in users can add and remove products from their cart
 * Logged in users have a shopping cart page where they can update the cart,  
  increase product quantity and delete products from their cart  
  _`Due:6/9/2020`_
+
+## 5. Comments/Reviews  
+* Logged in users can review products they have purchased 
+* Reviews can be accessed on the product page  
+ _`Due:6/7/2020`_  
 
 ## 6. Search Bar 
 * Users can search any product or category  
