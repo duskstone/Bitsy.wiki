@@ -20,4 +20,6 @@
 * `POST/api/users/userId/reviews` - creating a new review
 * `GET/api/products/productId/reviews` - returns the reviews of a product
 ### `shops` 
-* `GET/api/shops
+* `GET/api/shops/shopId` - returns a shop page
+* `POST/api/users/shops/shopId` - user creates a new shop
+* `UPDATE/api/users/shops/shopId` - user updates shop
