@@ -9,7 +9,8 @@
               * _Cart_
               * _CatergoryTabs_
          * `MainComponent`
-         * `Footer`     
+         * `Footer`
+              * _HelpTabs_     
            
 **The following routes, defined in `App`, will render components between `NavBar` and `Footer`.**     
 
