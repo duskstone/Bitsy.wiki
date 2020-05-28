@@ -6,12 +6,16 @@
                 username:"rockmanexe20xx",    
                 email:"rollfanlessthan3@email.com",
                 firstName: "Jimmy Statllion",
+                review_id: [9],
+                shop_id: [56],
               }, 
             74: {
                 id: 74,    
                 username:"16bitgamer",    
                 email:"8bitgamer@email.com",
                 firstName: "Ben Steele",
+                review_id: [54],
+                shop_id: [33],
               }
              },
            products: {     
