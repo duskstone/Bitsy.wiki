@@ -53,7 +53,7 @@
 * index on `product_id`
 
 
-## `shop`
+## `shops`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
