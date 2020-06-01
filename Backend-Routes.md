@@ -13,7 +13,6 @@
 * `GET/api/products` - returns main product page listing all catergoies/shops/search
 * `GET/api/products/productsId` - returns product page
 ### `cart_items`
-* `GET/api/users/:userId/cart_items` - returns users cart_items
 * `UPDATE/api/users/:userId/cart_items` - updates cart_items additions or removal
 ### `reviews`   
 * `POST/api/users/userId/reviews` - creating a new review
