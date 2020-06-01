@@ -23,7 +23,7 @@
 * `/users/:userId`
     * ProfileComponent
 * `/products`
-    *ProdcutsIndex
+    * ProdcutsIndex
 * `/products/:productId`
     * ProductComponent 
 * `/cart/cartId`
