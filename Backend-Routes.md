@@ -15,8 +15,7 @@
 ### `cart_items`
 * `GET/api/users/:userId/cart_items` - returns users cart_items
 * `UPDATE/api/users/:userId/cart_items` - updates cart_items additions or removal
-### `reviews` 
-* `GET/api/users/userId/reviews` - returns a users reviews
+### `reviews`   
 * `POST/api/users/userId/reviews` - creating a new review
 * `GET/api/products/productId/reviews` - returns the reviews of a product
 * `GET/api/shops/shopId/reviews` - returns the reviews of a shop
