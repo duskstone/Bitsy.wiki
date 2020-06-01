@@ -26,12 +26,8 @@
     *ProdcutsIndex
 * `/products/:productId`
     * ProductComponent 
-* `/cart/new`
-    * CartForm
 * `/cart/cartId`
     * CartShow
-* `/cart/cartId/edit`
-    * CartForm
 * `/reviews/new`
     * ReviewForm
 * `/reviews`
